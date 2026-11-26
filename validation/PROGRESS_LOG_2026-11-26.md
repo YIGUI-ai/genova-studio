@@ -69,7 +69,11 @@
   a limit of six, abstract 113 words against a target of about 100, and a
   rendered length of nine pages including metadata, figures, Table 1, and
   references.
-- Drafted the submission cover letter.
+- Completed the author block with the corresponding author's affiliation and
+  street address, leaving the manuscript free of unresolved fields.
+- Drafted the submission cover letter. It is held in the working conversation
+  rather than in this repository, because it is submission correspondence and
+  not part of the software record.
 
 ## Version-control and publication state
 
@@ -77,16 +81,28 @@
   `b8acff3162a2088165aa7f7764f8d7cb0ba71742`, and pushed that commit to
   GitHub `main`.
 - Committed the submission declarations and template alignment locally as
-  `fac9724`. This commit has not been pushed yet.
+  `fac9724`, and the author affiliation and this log as `b13d897`.
+- Neither commit has reached GitHub yet. The sandboxed shell used for this work
+  permits `git clone` and `git fetch` but refuses `git push`, so the push has
+  to be run from a terminal on the author's own machine. Until it runs, the
+  public repository named in metadata field C2 still serves the pre-submission
+  state.
 - The `v1.0.0` tag, frozen release ZIP, JAR, Zenodo archive, and DOI were not
   changed.
 - Zenodo does not need a new deposit for this documentation-and-validation
   work. A future v1.0.1 archive would be optional and would require a separate
   human release decision.
-- The existing Zenodo record metadata does still need one correction before
-  submission: its Creators field and its notes field still read
-  `PLACEHOLDER - authors to be filled before public release`. Editing record
-  metadata on Zenodo does not mint a new DOI.
+- Corrected the Zenodo record metadata, which had carried
+  `PLACEHOLDER - authors to be filled before public release` in both its
+  Creators field and its notes. The record now credits `Gui, Yi` and carries a
+  plain citation request. Editing published metadata does not mint a new DOI,
+  and the version DOI is unchanged.
+- Left the creator role empty. Zenodo's role vocabulary is DataCite's
+  contributorType, which has no Creator, Author, or Developer term, because an
+  entry in the Creators field is already a creator; the role had briefly been
+  set to `Producer`, which denotes a production or distribution party.
+- The archive record, `CITATION.cff`, and manuscript reference [15] now agree:
+  `Gui, Y. (2026). GENOVA Studio (Version v1.0.0). Zenodo.`
 
 ## Next status
 
@@ -96,6 +112,22 @@ evidence and manuscript updates. No further validation round is required for
 this dataset unless the software later implements and tests a new design such
 as `P × I × O`.
 
-The manuscript is otherwise submission-ready. The outstanding items are the
-Zenodo Creators metadata correction described above and a final read-through of
-the assembled DOCX before upload.
+The manuscript itself is submission-ready: no placeholder fields remain, the
+declarations the journal expects are present, and the template checks pass.
+
+What remains is outside the manuscript. The two local commits must be pushed
+from the author's own terminal before an editor clones the repository named in
+C2. The author has still to read the assembled nine-page DOCX end to end; the
+checks recorded here are mechanical ones on counts, section names, placeholder
+fields, and metadata, and they do not stand in for that review. The submission
+system additionally asks for suggested reviewers, an ORCID, and the competing
+interest declaration, none of which live in this repository. Note for reviewer
+suggestions that this work uses data from Vispoel et al. [14], which may bear
+on who can serve.
+
+Two internal development notes remain tracked in the repository that an editor
+or reviewer would see on cloning it: `HANDOFF_20261008.md` and
+`UNIFIED_DESIGN.md` at the root, and
+`paper/softwarex_submission_staging_2026-11-18/CLAUDE_MANUSCRIPT_HANDOFF.md`.
+They do not affect acceptance of the submission and are left in place as a
+deliberate choice rather than an oversight.
