@@ -78,7 +78,7 @@ The author declares that he has no known competing financial interests or person
 
 ## Declaration of generative AI and AI-assisted technologies in the writing process
 
-During the preparation of this work the author used OpenAI Codex and Anthropic Claude to assist with drafting and editing the manuscript text. The author reviewed and edited the content as needed and takes full responsibility for the content of the published article, including its sources and technical claims.
+During the preparation of this work the author used OpenAI chatGPT to assist with drafting and editing the manuscript text. The author reviewed and edited the content as needed and takes full responsibility for the content of the published article, including its sources and technical claims.
 
 ## Funding
 
